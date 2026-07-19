@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Restaurant Riva — Biograd na Moru · more, roštilj i pogled na marinu</title>
+<meta name="description" content="Restoran na biogradskoj rivi s pogledom na marinu. Riblja plata, svježa riba s gradela, tuna steak, škampi, pizza i roštilj. 4,5★ na Googleu, preko 1.000 recenzija. Rezervacije: 098 130 0613." />
+<link rel="canonical" href="https://artme-nx.github.io/restoran-riva-biograd-v4/" />
+<meta property="og:type" content="restaurant" />
+<meta property="og:locale" content="hr_HR" />
+<meta property="og:site_name" content="Restaurant Riva · Biograd na Moru" />
+<meta property="og:title" content="Restaurant Riva — Biograd na Moru" />
+<meta property="og:description" content="More, roštilj i pogled na marinu na biogradskoj rivi. Riblja plata, riba s gradela, pizza. 4,5★ / 1.000+ recenzija." />
+<meta property="og:url" content="https://artme-nx.github.io/restoran-riva-biograd-v4/" />
+<meta property="og:image" content="https://artme-nx.github.io/restoran-riva-biograd-v4/img/riva-terasa.webp" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Restaurant Riva","servesCuisine":["Mediterranean","Seafood","Pizza","Barbecue"],"priceRange":"€€€","telephone":"+385 98 130 0613","address":{"@type":"PostalAddress","streetAddress":"Obala kralja Petra Krešimira IV 4","addressLocality":"Biograd na Moru","postalCode":"23210","addressCountry":"HR"},"geo":{"@type":"GeoCoordinates","latitude":43.936494,"longitude":15.4419903},"url":"https://artme-nx.github.io/restoran-riva-biograd-v4/","acceptsReservations":"True","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","reviewCount":"1022"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --shell:#F1EFE8;
+    --shell-deep:#E5E1D6;
+    --cream:#FBF9F2;
+    --teal:#1E4A44;
+    --teal-deep:#123330;
+    --sea:#3E7E74;
+    --coral:#B85C43;
+    --brass:#BE9548;
+    --brass-deep:#9C7A38;
+    --ink:#20211E;
+    --muted:#77756A;
+    --font-display:'Cormorant Garamond', Georgia, serif;
+    --font-body:'DM Sans', system-ui, sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--shell);color:var(--ink);font-family:var(--font-body);font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--brass);color:var(--teal-deep)}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+  .eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-deep);font-weight:500}
+  h1,h2,h3{font-family:var(--font-display);font-weight:500;line-height:1.05;letter-spacing:.01em}
+  .italic{font-style:italic;font-weight:400}
+
+  header{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:20px 32px;transition:background .5s ease, padding .5s ease, box-shadow .5s ease}
+  header.scrolled{background:rgba(241,239,232,.93);backdrop-filter:blur(10px);padding:13px 32px;box-shadow:0 1px 0 rgba(32,33,30,.09)}
+  .logo{font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:.02em;display:flex;align-items:center;gap:10px;color:var(--teal)}
+  .logo svg{width:24px;height:24px;flex:none;color:var(--sea)}
+  nav.main{display:flex;gap:32px;align-items:center}
+  nav.main a{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink);opacity:.82;transition:opacity .3s}
+  nav.main a:hover{opacity:1}
+  .cta-btn{font-family:var(--font-body);font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:var(--sea);color:var(--cream);padding:12px 22px;border-radius:2px;border:none;cursor:pointer;transition:background .3s ease, transform .3s ease;font-weight:500}
+  .cta-btn:hover{background:var(--teal);transform:translateY(-1px)}
+  .menu-toggle{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px}
+  .menu-toggle span{width:24px;height:1.5px;background:var(--teal);display:block}
+
+  .hero{position:relative;height:100vh;min-height:640px;display:flex;align-items:center;justify-content:center;overflow:hidden;text-align:center}
+  .hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;filter:saturate(.99) contrast(1.03) brightness(.8);transform:scale(1.05)}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,51,48,.5) 0%,rgba(18,51,48,.28) 42%,rgba(18,51,48,.74) 100%)}
+  .hero-inner{position:relative;z-index:2;color:var(--cream);padding:0 24px;max-width:940px}
+  .hero .eyebrow{color:var(--brass);margin-bottom:20px}
+  .hero h1{font-size:clamp(48px,9vw,112px);color:var(--cream);text-shadow:0 2px 36px rgba(0,0,0,.4);line-height:.96}
+  .hero .tagline{font-family:var(--font-display);font-style:italic;font-size:clamp(21px,2.9vw,32px);font-weight:400;margin-top:22px;color:#EFE6D4;line-height:1.4;max-width:720px;margin-left:auto;margin-right:auto;text-shadow:0 1px 16px rgba(0,0,0,.44)}
+  .badge{display:inline-flex;align-items:center;gap:10px;margin-top:38px;border:1px solid rgba(239,230,212,.45);border-radius:40px;padding:9px 20px;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:#EFE6D4;backdrop-filter:blur(4px);background:rgba(18,51,48,.28)}
+  .badge .star{color:var(--brass);font-size:14px}
+  .scroll-ind{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);z-index:2;color:#EFE6D4;font-size:10px;letter-spacing:.25em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:.85}
+  .scroll-ind .line{width:1px;height:34px;background:#EFE6D4;animation:pulse 2.2s ease-in-out infinite}
+  @keyframes pulse{0%,100%{transform:scaleY(.4);opacity:.4}50%{transform:scaleY(1);opacity:1}}
+
+  section{position:relative;z-index:2}
+  .pad{padding:120px 0}
+  .reveal{opacity:0;transform:translateY(26px)}
+
+  .divider{display:flex;align-items:center;justify-content:center;gap:20px;color:var(--sea);padding:6px 0}
+  .divider .ln{height:1px;width:90px;background:linear-gradient(90deg,transparent,var(--sea))}
+  .divider .ln.r{background:linear-gradient(90deg,var(--sea),transparent)}
+  .divider svg{width:38px;height:38px;flex:none}
+
+  .manifest{text-align:center;max-width:780px;margin:0 auto}
+  .manifest .eyebrow{margin-bottom:22px;display:block}
+  .manifest p{font-family:var(--font-display);font-size:clamp(25px,3.5vw,39px);line-height:1.45;color:var(--teal);font-weight:400}
+  .manifest .sub{font-family:var(--font-body);font-size:16px;line-height:1.85;color:var(--muted);margin-top:28px;max-width:600px;margin-left:auto;margin-right:auto}
+
+  .menu-sec{background:var(--teal);color:var(--cream)}
+  .menu-sec .eyebrow{color:var(--brass)}
+  .sec-head{text-align:center;margin-bottom:60px}
+  .sec-head .eyebrow{margin-bottom:14px;display:block}
+  .sec-head h2{font-size:clamp(36px,5.2vw,60px)}
+  .sec-head .note{font-family:var(--font-display);font-style:italic;color:rgba(239,230,212,.72);font-size:20px;margin-top:12px}
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px 72px}
+  .menu-col h3{font-family:var(--font-display);font-size:26px;color:var(--brass);font-weight:600;margin-bottom:22px;padding-bottom:12px;border-bottom:1px solid rgba(190,149,72,.35);display:flex;align-items:center;gap:10px}
+  .dish{margin-bottom:20px}
+  .dish .dn{font-family:var(--font-display);font-size:21px;font-weight:500;color:var(--cream)}
+  .dish .dd{font-size:14.5px;color:rgba(239,230,212,.66);line-height:1.6;margin-top:2px}
+  .menu-foot{text-align:center;margin-top:52px;font-family:var(--font-display);font-style:italic;font-size:19px;color:rgba(239,230,212,.72)}
+
+  .story{display:grid;grid-template-columns:1fr 1fr;gap:78px;align-items:center}
+  .story-img{position:relative;overflow:hidden;border-radius:3px}
+  .story-img img{width:100%;height:600px;object-fit:cover;filter:saturate(.99) contrast(1.03)}
+  .story-txt .eyebrow{margin-bottom:16px;display:block}
+  .story-txt h2{font-size:clamp(34px,4.6vw,54px);margin-bottom:22px;color:var(--teal)}
+  .story-txt p{font-size:16px;line-height:1.86;color:#40413A;margin-bottom:16px}
+  .story-txt .sign{font-family:var(--font-display);font-style:italic;font-size:23px;color:var(--coral);margin-top:8px}
+
+  .gal-sec{background:var(--shell-deep)}
+  .gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+  .gallery figure{position:relative;overflow:hidden;border-radius:3px}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+  .gallery figure:hover img{transform:scale(1.06)}
+  .gallery figure .cap{position:absolute;left:0;right:0;bottom:0;padding:16px;font-family:var(--font-display);font-style:italic;font-size:16px;color:#EFE6D4;background:linear-gradient(0deg,rgba(12,28,26,.82),transparent);opacity:0;transform:translateY(8px);transition:.5s}
+  .gallery figure:hover .cap{opacity:1;transform:translateY(0)}
+  .g1{grid-column:span 7;height:430px}
+  .g2{grid-column:span 5;height:430px}
+  .g3{grid-column:span 4;height:330px}
+  .g4{grid-column:span 4;height:330px}
+  .g5{grid-column:span 4;height:330px}
+  .g6{grid-column:span 5;height:330px}
+  .g7{grid-column:span 7;height:330px}
+
+  .loc{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:stretch}
+  .loc-info .eyebrow{display:block;margin-bottom:14px}
+  .loc-info h2{font-size:clamp(34px,4.6vw,52px);margin-bottom:26px;color:var(--teal)}
+  .loc-block{margin-bottom:26px}
+  .loc-block .lh{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-deep);font-weight:500;margin-bottom:7px}
+  .loc-block p{font-size:16px;color:#40413A;line-height:1.72}
+  .map-box{position:relative;overflow:hidden;border-radius:3px;min-height:420px;border:1px solid rgba(119,117,106,.3)}
+  .map-box iframe{width:100%;height:100%;min-height:420px;border:0;filter:saturate(.98)}
+
+  .enquiry{background:var(--shell-deep)}
+  .enq-wrap{max-width:720px;margin:0 auto;text-align:center}
+  .enq-wrap .sec-head{margin-bottom:38px}
+  .enq-wrap .sec-head h2{color:var(--teal)}
+  .enq-wrap .note{color:var(--muted)}
+  form.res{display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:left}
+  form.res .full{grid-column:1/-1}
+  form.res label{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+  form.res input,form.res textarea,form.res select{width:100%;padding:13px 15px;border:1px solid rgba(119,117,106,.4);background:var(--cream);font-family:var(--font-body);font-size:15px;color:var(--ink);border-radius:2px;transition:border-color .3s}
+  form.res input:focus,form.res textarea:focus,form.res select:focus{outline:none;border-color:var(--sea)}
+  form.res textarea{resize:vertical;min-height:110px}
+  form.res button{justify-self:start;margin-top:6px}
+  .form-note{font-size:13px;color:var(--muted);margin-top:18px;font-style:italic;font-family:var(--font-display)}
+
+  footer{background:var(--teal-deep);color:#BFCCC7;padding:78px 0 34px}
+  .foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:46px;margin-bottom:52px}
+  .foot-brand .logo{color:var(--cream);margin-bottom:16px}
+  .foot-brand p{font-family:var(--font-display);font-style:italic;font-size:20px;color:rgba(239,230,212,.7);line-height:1.5;max-width:340px}
+  .foot-col h4{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin-bottom:16px;font-family:var(--font-body);font-weight:500}
+  .foot-col a,.foot-col p{display:block;font-size:15px;color:#BFCCC7;margin-bottom:9px;opacity:.85}
+  .foot-col a:hover{opacity:1;color:var(--cream)}
+  .foot-bottom{border-top:1px solid rgba(239,230,212,.15);padding-top:26px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:12.5px;color:rgba(191,204,199,.6)}
+
+  @media(max-width:880px){
+    nav.main{display:none}
+    .menu-toggle{display:flex}
+    .menu-grid,.story,.loc,.foot-top{grid-template-columns:1fr;gap:38px}
+    .story-img img{height:420px}
+    .gallery{grid-template-columns:1fr 1fr}
+    .g1,.g2,.g3,.g4,.g5,.g6,.g7{grid-column:span 1;height:240px}
+    .pad{padding:84px 0}
+    form.res{grid-template-columns:1fr}
+    .foot-bottom{flex-direction:column}
+    header{padding:15px 20px}
+    .wrap{padding:0 20px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    .reveal{opacity:1!important;transform:none!important}
+    .hero-bg img{transform:scale(1)!important}
+    .scroll-ind .line{animation:none}
+    *{scroll-behavior:auto!important}
+  }
+</style>
+</head>
+<body>
+
+<header id="header">
+  <a href="#top" class="logo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 15c1.5 0 1.5 1.4 3 1.4S7.5 15 9 15s1.5 1.4 3 1.4S13.5 15 15 15s1.5 1.4 3 1.4S19.5 15 21 15"/><path d="M3 19c1.5 0 1.5 1.4 3 1.4S7.5 19 9 19s1.5 1.4 3 1.4S13.5 19 15 19s1.5 1.4 3 1.4S19.5 19 21 19"/><circle cx="12" cy="8" r="3"/><path d="M12 5V3M12 11v2M9 8H7M17 8h-2"/></svg>
+    Restaurant&nbsp;Riva
+  </a>
+  <nav class="main">
+    <a href="#prica">Priča</a>
+    <a href="#menu">Jelovnik</a>
+    <a href="#ambijent">Galerija</a>
+    <a href="#lokacija">Lokacija</a>
+    <a href="tel:+385981300613" class="cta-btn">098 130 0613</a>
+  </nav>
+  <button class="menu-toggle" id="mtoggle" aria-label="Izbornik"><span></span><span></span><span></span></button>
+</header>
+
+<a id="top"></a>
+<section class="hero">
+  <div class="hero-bg"><img src="img/riva-terasa.webp" alt="Natkrivena terasa Restaurant Riva s pogledom na marinu, Biograd na Moru" /></div>
+  <div class="hero-inner">
+    <span class="eyebrow">Biograd na Moru · na rivi</span>
+    <h1>Restaurant Riva</h1>
+    <p class="tagline">More na tanjuru i pogled na marinu —<br />riblja plata, riba s gradela i roštilj, na samoj biogradskoj rivi.</p>
+    <div class="badge"><span class="star">★</span> 4,5 · Google · 1.000+ recenzija</div>
+  </div>
+  <div class="scroll-ind"><span>Otkrijte</span><span class="line"></span></div>
+</section>
+
+<!-- MANIFEST -->
+<section class="pad">
+  <div class="wrap manifest reveal">
+    <span class="eyebrow">Dobrodošli</span>
+    <p>Sjednete na terasu, pred vama marina i more, a na stolu riblja plata i čaša vina. Riva je mjesto gdje se biogradska šetnja pretvori u objed bez žurbe.</p>
+    <p class="sub">Moderan restoran na samoj rivi — natkrivena terasa s pogledom na marinu, more i roštilj u istoj kuhinji. Preko 1.000 gostiju dalo je ocjenu 4,5, zbog svježe ribe, urednog tanjura i mjesta koje diše uz more.</p>
+  </div>
+</section>
+
+<div class="divider wrap">
+  <span class="ln"></span>
+  <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1"><path d="M6 26c3 0 3 2.6 6 2.6S15 26 18 26s3 2.6 6 2.6S27 26 30 26s3 2.6 6 2.6S39 26 42 26"/><path d="M30 20c-4-3-10-3-14 0-2 1.4-3 3.4-3 6h20c0-2.6-1-4.6-3-6z" stroke-width=".9"/><circle cx="27" cy="24" r="1.1" fill="currentColor" stroke="none"/></svg>
+  <span class="ln r"></span>
+</div>
+
+<!-- MENU -->
+<section class="pad menu-sec" id="menu">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Naš jelovnik</span>
+      <h2>More, roštilj i pizza</h2>
+      <p class="note">Riba prema dnevnom ulovu — pitajte što danas preporučamo.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-col reveal">
+        <h3>Iz mora</h3>
+        <div class="dish"><div class="dn">Riblja plata</div><div class="dd">za dvoje — riba, škampi i plodovi mora na pladnju</div></div>
+        <div class="dish"><div class="dn">Riba s gradela</div><div class="dd">svježi lubin, orada ili ulov dana</div></div>
+        <div class="dish"><div class="dn">Tuna steak</div><div class="dd">odrezak tune s povrćem</div></div>
+        <div class="dish"><div class="dn">Škampi &amp; dagnje na buzaru</div><div class="dd">u umaku od bijelog vina i češnjaka</div></div>
+      </div>
+      <div class="menu-col reveal">
+        <h3>S roštilja</h3>
+        <div class="dish"><div class="dn">Miješano meso s roštilja</div><div class="dd">odresci, ćevapi i kobasica — za one koji ne jedu ribu</div></div>
+        <div class="dish"><div class="dn">Biftek tartar</div><div class="dd">klasik, ručno rezan, uz tost</div></div>
+        <div class="dish"><div class="dn">Riva burger</div><div class="dd">domaći burger s pomfritom</div></div>
+      </div>
+      <div class="menu-col reveal">
+        <h3>Pizza i pasta</h3>
+        <div class="dish"><div class="dn">Pizza</div><div class="dd">iz peći, s tankom koricom</div></div>
+        <div class="dish"><div class="dn">Tjestenina s morem</div><div class="dd">sa škampima i plodovima mora</div></div>
+      </div>
+      <div class="menu-col reveal">
+        <h3>Uz stol</h3>
+        <div class="dish"><div class="dn">Sezonske salate i prilozi</div><div class="dd">svježe, uz svako jelo</div></div>
+        <div class="dish"><div class="dn">Vino i pogled</div><div class="dd">uz marinu, kako i treba</div></div>
+      </div>
+    </div>
+    <p class="menu-foot reveal">Jelovnik prati more i sezonu. Za alergije i posebne želje — samo recite, rado izađemo u susret.</p>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="pad" id="prica">
+  <div class="wrap story">
+    <div class="story-img reveal" data-parallax><img src="img/riva-interijer.webp" alt="Interijer Restaurant Riva s kamenim zidom i pomorskim detaljima, Biograd" /></div>
+    <div class="story-txt reveal">
+      <span class="eyebrow">Naša priča</span>
+      <h2>Restoran uz marinu</h2>
+      <p>Riva stoji tamo gdje i pripada — na biogradskoj rivi, s terasom okrenutom moru i marini. Unutra kamen i pomorski detalji, vani jarboli i zalazak; ugođaj koji je moderan, a ostaje dalmatinski.</p>
+      <p>Kuhinja spaja more i roštilj: riblja plata i svježa riba s gradela, tuna i škampi, ali i pizza iz peći i dobar odrezak. Zato Riva jednako dobro primi obitelj na ručku i društvo na večeri uz vino.</p>
+      <p>Preko 1.000 gostiju ostavilo je ocjenu 4,5. Mi radije brojimo one koji se vraćaju.</p>
+      <p class="sign">Dobrodošli za naš stol uz more.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="pad gal-sec" id="ambijent">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Galerija</span>
+      <h2 style="color:var(--teal)">More na tanjuru, marina pred vama</h2>
+      <p class="note" style="color:var(--muted)">Ono zbog čega se gosti vraćaju u Biograd.</p>
+    </div>
+    <div class="gallery">
+      <figure class="g1 reveal"><img src="img/riblja-plata.webp" alt="Riblja plata — riba, škampi i plodovi mora" /><figcaption class="cap">riblja plata</figcaption></figure>
+      <figure class="g2 reveal"><img src="img/riba-umak.webp" alt="Riba s umakom na tanjuru" /><figcaption class="cap">riba, elegantno</figcaption></figure>
+      <figure class="g3 reveal"><img src="img/tuna-steak.webp" alt="Tuna steak s povrćem" /><figcaption class="cap">tuna steak</figcaption></figure>
+      <figure class="g4 reveal"><img src="img/riba-krumpir.webp" alt="Riba s gradela s krumpirom" /><figcaption class="cap">riba s gradela</figcaption></figure>
+      <figure class="g5 reveal"><img src="img/pizza.webp" alt="Pizza iz peći" /><figcaption class="cap">pizza iz peći</figcaption></figure>
+      <figure class="g6 reveal"><img src="img/mjesovito-meso.webp" alt="Miješano meso s roštilja" /><figcaption class="cap">s roštilja</figcaption></figure>
+      <figure class="g7 reveal"><img src="img/riva-terasa-vecer.webp" alt="Terasa Restaurant Riva navečer pod svjetlima" /><figcaption class="cap">terasa uvečer</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="pad" id="lokacija">
+  <div class="wrap loc">
+    <div class="loc-info reveal">
+      <span class="eyebrow">Gdje smo</span>
+      <h2>Na biogradskoj rivi</h2>
+      <div class="loc-block">
+        <div class="lh">Adresa</div>
+        <p>Obala kralja Petra Krešimira IV 4, 23210 Biograd na Moru. Na samoj rivi, uz marinu i šetnicu.</p>
+      </div>
+      <div class="loc-block">
+        <div class="lh">Radno vrijeme</div>
+        <p style="font-style:italic;font-family:var(--font-display);color:var(--muted)">Otvoreno kroz sezonu — za stol uz more preporučamo najavu telefonom.</p>
+      </div>
+      <div class="loc-block">
+        <div class="lh">Kontakt</div>
+        <p><a href="tel:+385981300613" style="color:var(--coral);text-decoration:underline;text-underline-offset:3px">098 130 0613</a><br />Nazovite za rezervaciju stola.</p>
+      </div>
+    </div>
+    <div class="map-box reveal">
+      <iframe src="https://maps.google.com/maps?q=Restaurant+Riva,+Obala+kralja+Petra+Kre%C5%A1imira+IV+4,+Biograd&ll=43.936494,15.4419903&output=embed" loading="lazy" title="Karta — Restaurant Riva, Biograd"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ENQUIRY -->
+<section class="pad enquiry" id="upit">
+  <div class="wrap enq-wrap reveal">
+    <div class="sec-head">
+      <span class="eyebrow">Rezervacija</span>
+      <h2>Rezervirajte stol uz marinu</h2>
+      <p class="note">Najbrže je nazvati: <a href="tel:+385981300613" style="color:var(--coral);font-weight:600;text-decoration:underline;text-underline-offset:3px">098 130 0613</a>. Ili nam pošaljite upit — javljamo se s potvrdom termina.</p>
+    </div>
+    <form class="res" onsubmit="event.preventDefault();this.querySelector('button').textContent='Hvala — javljamo se uskoro';this.querySelector('button').disabled=true;">
+      <div><label>Ime i prezime</label><input type="text" required placeholder="Vaše ime" /></div>
+      <div><label>E-mail</label><input type="email" required placeholder="vas@email.com" /></div>
+      <div><label>Datum</label><input type="date" required /></div>
+      <div><label>Broj gostiju</label><select><option>2 osobe</option><option>3 osobe</option><option>4 osobe</option><option>5 — 6 osoba</option><option>Više od 6</option></select></div>
+      <div class="full"><label>Poruka (poželjno vrijeme, posebne želje)</label><textarea placeholder="Recite nam štogod želite da znamo..."></textarea></div>
+      <div class="full"><button type="submit" class="cta-btn">Pošalji upit</button></div>
+    </form>
+    <p class="form-note">Za brzu potvrdu nazovite <a href="tel:+385981300613" style="color:var(--coral)">098 130 0613</a>.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M3 15c1.5 0 1.5 1.4 3 1.4S7.5 15 9 15s1.5 1.4 3 1.4S13.5 15 15 15s1.5 1.4 3 1.4S19.5 15 21 15"/><path d="M3 19c1.5 0 1.5 1.4 3 1.4S7.5 19 9 19s1.5 1.4 3 1.4S13.5 19 15 19s1.5 1.4 3 1.4S19.5 19 21 19"/><circle cx="12" cy="8" r="3"/><path d="M12 5V3M12 11v2M9 8H7M17 8h-2"/></svg>
+          Restaurant&nbsp;Riva
+        </div>
+        <p>Moderan restoran na biogradskoj rivi. More na tanjuru, roštilj i pizza — s pogledom na marinu.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Posjetite</h4>
+        <p>Obala kralja Petra Krešimira IV 4</p>
+        <p>23210 Biograd na Moru</p>
+        <a href="#lokacija">Pogledajte na karti →</a>
+      </div>
+      <div class="foot-col">
+        <h4>Kontakt</h4>
+        <a href="tel:+385981300613">098 130 0613</a>
+        <a href="#upit">Upit / Rezervacija</a>
+        <p>4,5 ★ · Google · 1.000+ recenzija</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Restaurant Riva · Biograd na Moru</span>
+      <span>More i marina, na samoj rivi.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var header=document.getElementById('header');
+  function onScroll(){ if(window.scrollY>60) header.classList.add('scrolled'); else header.classList.remove('scrolled'); }
+  onScroll(); window.addEventListener('scroll',onScroll,{passive:true});
+  document.getElementById('mtoggle').addEventListener('click',function(){
+    document.querySelector('#upit').scrollIntoView({behavior:'smooth'});
+  });
+  if(reduce) return;
+  var lenis=new Lenis({lerp:0.2, wheelMultiplier:1, smoothWheel:true, syncTouch:false});
+  function raf(t){lenis.raf(t);requestAnimationFrame(raf);} requestAnimationFrame(raf);
+  if(window.gsap && window.ScrollTrigger){
+    gsap.registerPlugin(ScrollTrigger);
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.to('.hero-bg img',{scale:1.0,duration:2.4,ease:'power2.out'});
+    gsap.utils.toArray('.reveal').forEach(function(el){
+      gsap.to(el,{opacity:1,y:0,duration:1.0,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 86%'}});
+    });
+    gsap.utils.toArray('[data-parallax] img').forEach(function(img){
+      gsap.to(img,{yPercent:12,ease:'none',scrollTrigger:{trigger:img,start:'top bottom',end:'bottom top',scrub:1}});
+    });
+  }
+})();
+</script>
+</body>
+</html>

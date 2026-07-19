@@ -1,0 +1,6 @@
+Restaurant Riva — v4 truth-pass (Biograd · moderan restoran na rivi, marina; teal-green/coral/brass paleta)
+Live URL: https://artme-nx.github.io/restoran-riva-biograd-v4/
+Repo URL: https://github.com/artme-nx/restoran-riva-biograd-v4
+Account: artme-nx
+Objavljeno: 2026-07-19
+Napomena: BROJ tier RAZRIJEŠEN → broj 098 130 0613 GBP-potvrđen (claimed/owner-managed) + vlastiti eatbu profil; kartični 023 384 768 (TZ, dijeljen s Restoranom Obala) i FB fiksni 023 384 760 su starije fiksne — odbačeni. 9 fotki — 1 vlasnička (GBP „Prenio vlasnik") + 8 gostinskih iz GBP kategorija (Ugođaj/Hrana i piće); identitet potvrđen dosljednom natkrivenom terasom (zelene velvet stolice, marina, pomorski detalji). Rating 4,5/1022 (Google). Adresa Obala kralja P. Krešimira IV 4, 23210 Biograd; geo 43.936494,15.4419903. Web=eatbu = usporedni kut. Radno vrijeme NIJE tvrdo potvrđeno na GBP-u → nije stavljeno konkretno (samo „kroz sezonu, najava"); openingHours izostavljen iz JSON-LD. Fotke gostinske zamijeniti vlasničkim pri prodaji. Premium restoran-riva-v3 (Next.js) NE dira se; v1/v2 netaknuti.
